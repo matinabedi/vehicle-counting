@@ -1,4 +1,16 @@
-#  Vehicle Counting with YOLOv8 + SORT
+#  Vehicle Counter
+
+
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/5f95340b-4faf-454d-8950-0a144522364b" 
+       style="max-width: 400px; border-radius: 12px; box-shadow: 0 0 8px rgba(0,0,0,0.2);">
+</p>
+
+---
+
+Counting with YOLOv8 + SORT
+
+
 
 This project counts vehicles in a video using **YOLOv8** for detection and **SORT** for tracking.
 It draws boxes around vehicles, assigns IDs, and counts how many cross a line.
@@ -11,37 +23,4 @@ It draws boxes around vehicles, assigns IDs, and counts how many cross a line.
 * Tracks each vehicle with a unique ID.
 * Counts vehicles crossing a red line.
 * Saves the processed video with results.
-
----
-
-##  Setup
-
-1. Clone the repo:
-
-```bash
-git clone https://github.com/matinabedi/vehicle-counting.git
-cd vehicle-counting
-```
-
-2. Install dependencies:
-
-```bash
-pip install -r requirements.txt
-```
-
-
-
-3. Put your input video in the `video/` folder (e.g., `video/input.mp4`).
-
-
----
-
-##  Run
-
-```bash
-python main.py
-```
-
-* Input: `video/input.mp4`
-* Output: `video/output.mp4`
 
